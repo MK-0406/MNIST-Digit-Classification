@@ -2,6 +2,8 @@
 
 This repository contains a Jupyter Notebook for classifying MNIST handwritten digits and evaluating model performance with common machine learning metrics and visualizations.
 
+Demo link: https://colab.research.google.com/drive/1_5QiXmAeciktFxoG9xPDDZg8cntztEfl?usp=sharing
+
 The core work happens in the notebook [SourceCode.ipynb](SourceCode.ipynb). It:
 - Loads MNIST via TensorFlow’s dataset loader
 - Preprocesses data (flattening, normalization, deduplication)
